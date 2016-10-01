@@ -6,3 +6,5 @@ NMAP is the default go to tool for network analysis and forensics.  It has incre
 Link to common NMAP commands - [Link](https://highon.coffee/blog/nmap-cheat-sheet/) 
 
 ![NMAP](https://nmap.org/images/nmap-401-demoscan-798x774.gif)
+
+NMAP is incredible.  It can see everything that is on the network.  Make sure you have the rights to do some of these things as they could be seen as malicious and get you in serious trouble.  Also it contains many extra commands to run like NetCat.
