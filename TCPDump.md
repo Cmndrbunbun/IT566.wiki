@@ -1,6 +1,6 @@
 Link to homepage - [Link](http://www.tcpdump.org/)
 
-Link to download page - [Link](http://www.tcpdump.org/#latest-release)
+Link to free download - [Link](http://www.tcpdump.org/#latest-release)
 
 TCPDump is a handy-lightweight tool if you do not have access to other network analyzers.  This can bee simply placed on a flash drive and run on infected machines to pull full dumps of data.  Note that this tool can mess with a bunch of stuff like a memory dump does, so I recommend using this tool as a last resort and at the end of a report.  
 
